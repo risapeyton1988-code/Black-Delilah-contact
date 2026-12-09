@@ -1,0 +1,183 @@
+:root{
+    --black:#0d0a0b;
+    --cream:#f2ebdd;
+    --copper:#b87333;
+    --burgundy:#5a2326;
+    --rose:#7b2f36;
+}
+
+*{
+    box-sizing:border-box;
+}
+
+body{
+    margin:0;
+    background:var(--black);
+    color:var(--cream);
+    font-family:'Cormorant Garamond', serif;
+    background-image:url("background.jpg");
+    background-size:cover;
+    background-position:center;
+    background-attachment:fixed;
+}
+
+.overlay{
+    position:fixed;
+    inset:0;
+    background:rgba(13,10,11,.88);
+}
+
+.container{
+    position:relative;
+    z-index:10;
+    max-width:600px;
+    margin:auto;
+    padding:24px;
+}
+
+.hero{
+    text-align:center;
+    margin-bottom:30px;
+}
+
+.logo{
+    width:240px;
+    max-width:90%;
+    margin-bottom:12px;
+}
+
+h1{
+    font-family:'Cinzel', serif;
+    margin:0;
+    color:var(--cream);
+    letter-spacing:2px;
+}
+
+h2{
+    font-family:'Cinzel', serif;
+    margin-top:4px;
+    color:var(--copper);
+    letter-spacing:4px;
+    font-size:1.1rem;
+}
+
+.tagline{
+    font-style:italic;
+    font-size:1.25rem;
+}
+
+.section-title{
+    text-align:center;
+    font-family:'Cinzel', serif;
+    margin-top:30px;
+    margin-bottom:15px;
+    color:var(--copper);
+    letter-spacing:2px;
+}
+
+.card{
+    background:rgba(90,35,38,.35);
+    border:1px solid var(--copper);
+    border-radius:18px;
+    padding:20px;
+    margin:15px 0;
+    backdrop-filter:blur(4px);
+}
+
+.delilah-card{
+    text-align:center;
+}
+
+.delilah-photo{
+    width:220px;
+    max-width:100%;
+    border-radius:18px;
+    border:2px solid var(--copper);
+    margin-bottom:15px;
+}
+
+.button{
+    display:block;
+    text-decoration:none;
+    text-align:center;
+    margin:14px 0;
+    padding:16px;
+    background:var(--burgundy);
+    color:var(--cream);
+    border:2px solid var(--copper);
+    border-radius:18px;
+    font-size:1.2rem;
+    transition:.2s ease;
+}
+
+.button:hover{
+    transform:translateY(-2px);
+    box-shadow:0 0 15px rgba(184,115,51,.35);
+}
+
+.featured{
+    background:var(--copper);
+    color:#000;
+    font-weight:bold;
+}
+
+.teacher-special{
+    background:linear-gradient(
+        180deg,
+        rgba(123,47,54,.55),
+        rgba(90,35,38,.35)
+    );
+
+    border:2px solid var(--copper);
+    border-radius:20px;
+    padding:20px;
+    text-align:center;
+    margin-top:30px;
+}
+
+.discount{
+    font-size:2rem;
+    color:var(--copper);
+    font-weight:bold;
+    margin:10px 0;
+}
+
+.favorites{
+
+    margin-top:30px;
+    text-align:center;
+
+    border-top:1px solid rgba(184,115,51,.4);
+    padding-top:20px;
+}
+
+.favorites ul{
+    list-style:none;
+    padding:0;
+}
+
+.favorites li{
+    padding:8px 0;
+    font-size:1.15rem;
+}
+
+.large-text{
+    font-size:1.3rem;
+}
+
+footer{
+    text-align:center;
+    margin-top:40px;
+    padding-top:20px;
+    border-top:1px solid rgba(184,115,51,.35);
+}
+
+.footer-title{
+    font-family:'Cinzel', serif;
+    color:var(--copper);
+}
+
+.footer-tagline{
+    margin-top:10px;
+    font-style:italic;
+}
